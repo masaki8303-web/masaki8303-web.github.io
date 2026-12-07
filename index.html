@@ -58,6 +58,7 @@
   .card .meta{display:flex;justify-content:space-between;gap:12px;padding-top:14px}
   .card h3{font-size:18px;font-weight:600}
   .card .sub{font-size:13px;color:var(--mute);white-space:nowrap}
+  .card .desc{font-size:14px;color:var(--mute);margin-top:4px}
 
   /* about */
   .about{background:var(--ink);color:var(--paper)}
@@ -113,7 +114,7 @@
 </header>
 
 <section class="hero" id="top" style="padding:0">
-  <img id="heroImg" alt="" src="">
+  <img id="heroImg" alt="" hidden>
   <div class="wrap">
     <div class="eyebrow" style="color:rgba(255,255,255,.75)">Architecture · Product · Event · AI</div>
     <h1>공간의 가치를<br>한 장으로.</h1>
@@ -185,7 +186,7 @@
 
   // hero: first project flagged hero, else first image
   const heroP = P.find(p=>p.hero && p.images.length) || P.find(p=>p.images.length);
-  if (heroP) document.getElementById('heroImg').src = heroP.cover || heroP.images[0];
+  if (heroP) { const h=document.getElementById('heroImg'); h.src = heroP.heroImage || heroP.images[0]; h.hidden = false; }
 
   function render(cat){
     grid.innerHTML = '';
@@ -194,8 +195,9 @@
       el.className = 'card';
       const cover = p.cover || p.images[0];
       el.innerHTML = `<div class="thumb">${cover?`<img loading="lazy" src="${cover}" alt="${p.title}">`:`<div class="empty">이미지 준비 중</div>`}</div>
-        <div class="meta"><h3>${p.title}</h3><span class="sub">${p.category} · ${p.year||''}</span></div>`;
-      if (p.images.length) el.onclick = ()=>openLB(p,0);
+        <div class="meta"><h3>${p.title}</h3><span class="sub">${p.client||p.category} · ${p.year||''}</span></div>
+        <p class="desc">${p.description||''}</p>`;
+      if (p.images.length) el.onclick = ()=>openLB({...p, images:[p.cover,...p.images].filter(Boolean)},0);
       grid.appendChild(el);
     });
   }
@@ -209,6 +211,7 @@
 
   // lightbox
   const lb=document.getElementById('lb'), lbImg=document.getElementById('lbImg');
+  // lightbox: cover first, then photos
   let cur=null, idx=0;
   function show(){ lbImg.src=cur.images[idx]; document.getElementById('lbCount').textContent=`${idx+1} / ${cur.images.length}`; }
   function openLB(p,i){ cur=p; idx=i; document.getElementById('lbTitle').textContent=`${p.title} — ${p.client||''}`; document.getElementById('lbDesc').textContent=p.description||''; show(); lb.classList.add('open'); document.body.style.overflow='hidden'; }
