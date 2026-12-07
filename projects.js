@@ -1,6 +1,300 @@
 // 포트폴리오 목록 — 새 프로젝트는 이 배열에 항목 하나를 추가하면 홈페이지에 반영됩니다.
 window.PROJECTS = [
   {
+    "id": "daejeon-jungchon",
+    "title": "대전 중촌 SK VIEW",
+    "client": "SK에코플랜트",
+    "category": "건축사진",
+    "year": 2025,
+    "description": "단지 전경, 조경 시설 촬영",
+    "cover": "images/daejeon-jungchon/cover.jpg",
+    "images": [
+      "images/daejeon-jungchon/01.jpg",
+      "images/daejeon-jungchon/02.jpg",
+      "images/daejeon-jungchon/03.jpg",
+      "images/daejeon-jungchon/04.jpg",
+      "images/daejeon-jungchon/05.jpg",
+      "images/daejeon-jungchon/06.jpg",
+      "images/daejeon-jungchon/07.jpg",
+      "images/daejeon-jungchon/08.jpg",
+      "images/daejeon-jungchon/09.jpg",
+      "images/daejeon-jungchon/10.jpg"
+    ]
+  },
+  {
+    "id": "osan-skview-2",
+    "title": "오산 SK VIEW 2차",
+    "client": "SK에코플랜트",
+    "category": "건축사진",
+    "year": 2025,
+    "description": "단지 전경, 조경 시설 촬영",
+    "cover": "images/osan-skview-2/cover.jpg",
+    "images": [
+      "images/osan-skview-2/01.jpg",
+      "images/osan-skview-2/02.jpg",
+      "images/osan-skview-2/03.jpg",
+      "images/osan-skview-2/04.jpg",
+      "images/osan-skview-2/05.jpg",
+      "images/osan-skview-2/06.jpg",
+      "images/osan-skview-2/07.jpg",
+      "images/osan-skview-2/08.jpg",
+      "images/osan-skview-2/09.jpg",
+      "images/osan-skview-2/10.jpg"
+    ]
+  },
+  {
+    "id": "yangjeong-xi-thesharp",
+    "title": "양정 자이더샵 SK VIEW",
+    "client": "SK에코플랜트",
+    "category": "건축사진",
+    "year": 2025,
+    "description": "단지 전경, 조경 시설 촬영",
+    "cover": "images/yangjeong-xi-thesharp/cover.jpg",
+    "images": [
+      "images/yangjeong-xi-thesharp/01.jpg",
+      "images/yangjeong-xi-thesharp/02.jpg",
+      "images/yangjeong-xi-thesharp/03.jpg",
+      "images/yangjeong-xi-thesharp/04.jpg",
+      "images/yangjeong-xi-thesharp/05.jpg",
+      "images/yangjeong-xi-thesharp/06.jpg",
+      "images/yangjeong-xi-thesharp/07.jpg",
+      "images/yangjeong-xi-thesharp/08.jpg",
+      "images/yangjeong-xi-thesharp/09.jpg",
+      "images/yangjeong-xi-thesharp/10.jpg"
+    ]
+  },
+  {
+    "id": "cheongna-skv1",
+    "title": "청라 SK V1",
+    "client": "SK에코플랜트",
+    "category": "건축사진",
+    "year": 2024,
+    "description": "건물 외관, 옥상정원·공개공지 촬영",
+    "cover": "images/cheongna-skv1/cover.jpg",
+    "images": [
+      "images/cheongna-skv1/01.jpg",
+      "images/cheongna-skv1/02.jpg",
+      "images/cheongna-skv1/03.jpg",
+      "images/cheongna-skv1/04.jpg",
+      "images/cheongna-skv1/05.jpg",
+      "images/cheongna-skv1/06.jpg",
+      "images/cheongna-skv1/07.jpg",
+      "images/cheongna-skv1/08.jpg",
+      "images/cheongna-skv1/09.jpg",
+      "images/cheongna-skv1/10.jpg"
+    ]
+  },
+  {
+    "id": "osan-skview-1",
+    "title": "오산 SK VIEW 1차",
+    "client": "SK에코플랜트",
+    "category": "건축사진",
+    "year": 2024,
+    "description": "단지 전경, 조경 시설 촬영",
+    "cover": "images/osan-skview-1/cover.jpg",
+    "images": [
+      "images/osan-skview-1/01.jpg",
+      "images/osan-skview-1/02.jpg",
+      "images/osan-skview-1/03.jpg",
+      "images/osan-skview-1/04.jpg",
+      "images/osan-skview-1/05.jpg",
+      "images/osan-skview-1/06.jpg",
+      "images/osan-skview-1/07.jpg",
+      "images/osan-skview-1/08.jpg",
+      "images/osan-skview-1/09.jpg",
+      "images/osan-skview-1/10.jpg"
+    ]
+  },
+  {
+    "id": "gimpo-logistics",
+    "title": "김포 물류창고",
+    "client": "SK에코플랜트",
+    "category": "건축사진",
+    "year": 2024,
+    "description": "물류센터 전경, 주요 시설 촬영",
+    "cover": "images/gimpo-logistics/cover.jpg",
+    "images": [
+      "images/gimpo-logistics/01.jpg",
+      "images/gimpo-logistics/02.jpg",
+      "images/gimpo-logistics/03.jpg",
+      "images/gimpo-logistics/04.jpg",
+      "images/gimpo-logistics/05.jpg",
+      "images/gimpo-logistics/06.jpg",
+      "images/gimpo-logistics/07.jpg",
+      "images/gimpo-logistics/08.jpg",
+      "images/gimpo-logistics/09.jpg",
+      "images/gimpo-logistics/10.jpg"
+    ]
+  },
+  {
+    "id": "hakik-skview",
+    "title": "학익 SK VIEW",
+    "client": "SK에코플랜트",
+    "category": "건축사진",
+    "year": 2024,
+    "description": "단지 전경, 조경 시설 촬영",
+    "cover": "images/hakik-skview/cover.jpg",
+    "images": [
+      "images/hakik-skview/01.jpg",
+      "images/hakik-skview/02.jpg",
+      "images/hakik-skview/03.jpg",
+      "images/hakik-skview/04.jpg",
+      "images/hakik-skview/05.jpg",
+      "images/hakik-skview/06.jpg",
+      "images/hakik-skview/07.jpg",
+      "images/hakik-skview/08.jpg",
+      "images/hakik-skview/09.jpg",
+      "images/hakik-skview/10.jpg"
+    ]
+  },
+  {
+    "id": "dongseongro-leaders-view",
+    "title": "동성로 SK Leaders' VIEW",
+    "client": "SK에코플랜트",
+    "category": "건축사진",
+    "year": 2024,
+    "description": "건물 외관, 조경층 촬영",
+    "cover": "images/dongseongro-leaders-view/cover.jpg",
+    "images": [
+      "images/dongseongro-leaders-view/01.jpg",
+      "images/dongseongro-leaders-view/02.jpg",
+      "images/dongseongro-leaders-view/03.jpg",
+      "images/dongseongro-leaders-view/04.jpg",
+      "images/dongseongro-leaders-view/05.jpg",
+      "images/dongseongro-leaders-view/06.jpg",
+      "images/dongseongro-leaders-view/07.jpg",
+      "images/dongseongro-leaders-view/08.jpg",
+      "images/dongseongro-leaders-view/09.jpg",
+      "images/dongseongro-leaders-view/10.jpg"
+    ]
+  },
+  {
+    "id": "geumjeong-v1-center",
+    "title": "금정역 3차 SK V1 center",
+    "client": "SK에코플랜트",
+    "category": "건축사진",
+    "year": 2024,
+    "description": "건물 외관, 옥상정원·공개공지 촬영",
+    "cover": "images/geumjeong-v1-center/cover.jpg",
+    "images": [
+      "images/geumjeong-v1-center/01.jpg",
+      "images/geumjeong-v1-center/02.jpg",
+      "images/geumjeong-v1-center/03.jpg",
+      "images/geumjeong-v1-center/04.jpg",
+      "images/geumjeong-v1-center/05.jpg",
+      "images/geumjeong-v1-center/06.jpg",
+      "images/geumjeong-v1-center/07.jpg",
+      "images/geumjeong-v1-center/08.jpg",
+      "images/geumjeong-v1-center/09.jpg",
+      "images/geumjeong-v1-center/10.jpg"
+    ]
+  },
+  {
+    "id": "pyeongchon-trigia",
+    "title": "평촌 트리지아",
+    "client": "SK에코플랜트",
+    "category": "건축사진",
+    "year": 2024,
+    "description": "단지 전경, 조경 시설 촬영",
+    "cover": "images/pyeongchon-trigia/cover.jpg",
+    "images": [
+      "images/pyeongchon-trigia/01.jpg",
+      "images/pyeongchon-trigia/02.jpg",
+      "images/pyeongchon-trigia/03.jpg",
+      "images/pyeongchon-trigia/04.jpg",
+      "images/pyeongchon-trigia/05.jpg",
+      "images/pyeongchon-trigia/06.jpg",
+      "images/pyeongchon-trigia/07.jpg",
+      "images/pyeongchon-trigia/08.jpg",
+      "images/pyeongchon-trigia/09.jpg",
+      "images/pyeongchon-trigia/10.jpg"
+    ]
+  },
+  {
+    "id": "daegu-dalseo",
+    "title": "대구 달서 SK VIEW",
+    "client": "SK에코플랜트",
+    "category": "건축사진",
+    "year": 2024,
+    "description": "단지 전경, 조경 시설 촬영",
+    "cover": "images/daegu-dalseo/cover.jpg",
+    "images": [
+      "images/daegu-dalseo/01.jpg",
+      "images/daegu-dalseo/02.jpg",
+      "images/daegu-dalseo/03.jpg",
+      "images/daegu-dalseo/04.jpg",
+      "images/daegu-dalseo/05.jpg",
+      "images/daegu-dalseo/06.jpg",
+      "images/daegu-dalseo/07.jpg",
+      "images/daegu-dalseo/08.jpg",
+      "images/daegu-dalseo/09.jpg",
+      "images/daegu-dalseo/10.jpg"
+    ]
+  },
+  {
+    "id": "define-centum",
+    "title": "드파인 센텀",
+    "client": "SK에코플랜트",
+    "category": "건축사진",
+    "year": 2024,
+    "description": "단지 전경, 조경 시설 촬영",
+    "cover": "images/define-centum/cover.jpg",
+    "images": [
+      "images/define-centum/01.jpg",
+      "images/define-centum/02.jpg",
+      "images/define-centum/03.jpg",
+      "images/define-centum/04.jpg",
+      "images/define-centum/05.jpg",
+      "images/define-centum/06.jpg",
+      "images/define-centum/07.jpg",
+      "images/define-centum/08.jpg",
+      "images/define-centum/09.jpg",
+      "images/define-centum/10.jpg"
+    ]
+  },
+  {
+    "id": "cheongju-skview-xi",
+    "title": "청주 SK VIEW 자이",
+    "client": "SK에코플랜트",
+    "category": "건축사진",
+    "year": 2024,
+    "description": "단지 전경, 조경 시설 촬영",
+    "cover": "images/cheongju-skview-xi/cover.jpg",
+    "images": [
+      "images/cheongju-skview-xi/01.jpg",
+      "images/cheongju-skview-xi/02.jpg",
+      "images/cheongju-skview-xi/03.jpg",
+      "images/cheongju-skview-xi/04.jpg",
+      "images/cheongju-skview-xi/05.jpg",
+      "images/cheongju-skview-xi/06.jpg",
+      "images/cheongju-skview-xi/07.jpg",
+      "images/cheongju-skview-xi/08.jpg",
+      "images/cheongju-skview-xi/09.jpg",
+      "images/cheongju-skview-xi/10.jpg"
+    ]
+  },
+  {
+    "id": "dongtan-lakeone",
+    "title": "동탄 레이크원",
+    "client": "SK에코플랜트",
+    "category": "건축사진",
+    "year": 2024,
+    "description": "건물 외관, 정원·조경 시설 촬영",
+    "cover": "images/dongtan-lakeone/cover.jpg",
+    "images": [
+      "images/dongtan-lakeone/01.jpg",
+      "images/dongtan-lakeone/02.jpg",
+      "images/dongtan-lakeone/03.jpg",
+      "images/dongtan-lakeone/04.jpg",
+      "images/dongtan-lakeone/05.jpg",
+      "images/dongtan-lakeone/06.jpg",
+      "images/dongtan-lakeone/07.jpg",
+      "images/dongtan-lakeone/08.jpg",
+      "images/dongtan-lakeone/09.jpg",
+      "images/dongtan-lakeone/10.jpg"
+    ]
+  },
+  {
     "id": "gwangju-gyerim",
     "title": "광주계림 IPARK SK VIEW",
     "client": "SK에코플랜트",
