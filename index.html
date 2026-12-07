@@ -91,6 +91,12 @@
   .thumb .play{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:rgba(0,0,0,.55);pointer-events:none}
   .thumb .play:after{content:"";position:absolute;left:26px;top:20px;border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent #fff}
   .thumb{position:relative}
+  .grid.vgrid{grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:18px}
+  .grid.vgrid .thumb{aspect-ratio:9/16}
+  .grid.vgrid .thumb .sbg{display:none}
+  .grid.vgrid .thumb .sfr{left:0;transform:none;width:100%}
+  .grid.hgrid .thumb{aspect-ratio:16/9}
+  .card.vonly .meta,.card.vonly .desc{display:none}
   .thumb .sbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(18px) brightness(.6);transform:scale(1.15)}
   .thumb .sfr{position:absolute;top:0;bottom:0;left:50%;transform:translateX(-50%);aspect-ratio:9/16;overflow:hidden}
   .card .thumb .sfr img{width:100%;height:100%;object-fit:cover}
@@ -203,9 +209,13 @@
   function media(p){ return [...[p.cover,...(p.images||[])].filter(Boolean).filter((v,i,a)=>a.indexOf(v)===i).map(src=>({src})), ...vids(p).map(id=>({yt:id,short:isShort(p)}))]; }
   function render(cat){
     grid.innerHTML = '';
-    P.filter(p => cat==="전체" || p.category===cat).forEach(p=>{
+    grid.className = 'grid' + ((cat==='숏폼'||cat==='AI 콘텐츠')?' vgrid':cat==='가로형 영상'?' hgrid':'');
+    const list = P.filter(p => cat==="전체" || p.category===cat);
+    const vlist = list.filter(p=>!(p.images||[]).length && vids(p).length);
+    const vitems = vlist.map(p=>({yt:vids(p)[0],short:isShort(p),p}));
+    list.forEach(p=>{
       const el = document.createElement('article');
-      el.className = 'card';
+      el.className = 'card' + (p.title?'':' vonly');
       const v = vids(p), sh = isShort(p);
       const cover = p.cover || (p.images||[])[0] || (v[0] && `https://i.ytimg.com/vi/${v[0]}/${sh?'hqdefault':'maxresdefault'}.jpg`);
       const fb = v[0] && !sh ? ` onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${v[0]}/hqdefault.jpg'"` : '';
@@ -213,10 +223,12 @@
         ? `<img class="sbg" loading="lazy" src="${cover}" alt=""><div class="sfr"><img loading="lazy" src="${cover}" alt="${p.title}"></div>`
         : `<img loading="lazy" src="${cover}"${fb} alt="${p.title}">`);
       el.innerHTML = `<div class="thumb">${img}${v.length?'<span class="play"></span>':''}</div>
-        <div class="meta"><h3>${p.title}</h3><span class="sub">${p.client||p.category} · ${p.year||''}</span></div>
+        <div class="meta"><h3>${p.title}</h3><span class="sub">${[p.client||p.category, p.year].filter(Boolean).join(' · ')}</span></div>
         <p class="desc">${p.description||''}</p>`;
       const m = media(p);
-      if (m.length) el.onclick = ()=>openLB(p, m, (!p.images||!p.images.length) && v.length ? m.findIndex(x=>x.yt) : 0);
+      const vi = vlist.indexOf(p);
+      if (vi>=0) el.onclick = ()=>openLB(p, vitems, vi);
+      else if (m.length) el.onclick = ()=>openLB(p, m, 0);
       grid.appendChild(el);
     });
   }
@@ -237,6 +249,8 @@
     const it=items[idx]; stage.querySelectorAll('iframe').forEach(f=>f.remove());
     if(it.yt){ lbImg.hidden=true; const f=document.createElement('iframe'); f.src=`https://www.youtube-nocookie.com/embed/${it.yt}?autoplay=1&rel=0`; f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen=true; if(it.short) f.className='short'; stage.appendChild(f); }
     else { lbImg.hidden=false; lbImg.src=it.src; }
+    const tp = it.p || cur; document.getElementById('lbTitle').textContent = [tp.title, tp.client].filter(Boolean).join(' — ');
+    document.getElementById('lbDesc').textContent = tp.description||'';
     document.getElementById('lbCount').textContent = items.length>1 ? `${idx+1} / ${items.length}` : '';
     const nav=document.querySelector('.lb-nav'); nav.style.display = items.length>1 ? '' : 'none';
   }
