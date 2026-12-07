@@ -1,6 +1,298 @@
 // 포트폴리오 목록 — 새 프로젝트는 이 배열에 항목 하나를 추가하면 홈페이지에 반영됩니다.
 window.PROJECTS = [
   {
+    "id": "gangdong-ipark-the-river",
+    "title": "강동 아이파크 더 리버",
+    "client": "HDC현대산업개발",
+    "category": "건축사진",
+    "year": 2025,
+    "description": "건물 외관, 조경 촬영",
+    "cover": "images/gangdong-ipark-the-river/cover.jpg",
+    "images": [
+      "images/gangdong-ipark-the-river/01.jpg",
+      "images/gangdong-ipark-the-river/02.jpg",
+      "images/gangdong-ipark-the-river/03.jpg",
+      "images/gangdong-ipark-the-river/04.jpg",
+      "images/gangdong-ipark-the-river/05.jpg",
+      "images/gangdong-ipark-the-river/06.jpg",
+      "images/gangdong-ipark-the-river/07.jpg",
+      "images/gangdong-ipark-the-river/08.jpg",
+      "images/gangdong-ipark-the-river/09.jpg",
+      "images/gangdong-ipark-the-river/10.jpg"
+    ]
+  },
+  {
+    "id": "nonsan-ipark",
+    "title": "논산 아이파크",
+    "client": "HDC현대산업개발",
+    "category": "건축사진",
+    "year": 2025,
+    "description": "단지 전경, 조경 시설 촬영",
+    "cover": "images/nonsan-ipark/cover.jpg",
+    "images": [
+      "images/nonsan-ipark/01.jpg",
+      "images/nonsan-ipark/02.jpg",
+      "images/nonsan-ipark/03.jpg",
+      "images/nonsan-ipark/04.jpg",
+      "images/nonsan-ipark/05.jpg",
+      "images/nonsan-ipark/06.jpg",
+      "images/nonsan-ipark/07.jpg",
+      "images/nonsan-ipark/08.jpg",
+      "images/nonsan-ipark/09.jpg",
+      "images/nonsan-ipark/10.jpg"
+    ]
+  },
+  {
+    "id": "daegu-beomeo-ipark-2",
+    "title": "대구 범어 2차 아이파크",
+    "client": "HDC현대산업개발",
+    "category": "건축사진",
+    "year": 2025,
+    "description": "단지 전경, 조경 시설 촬영",
+    "cover": "images/daegu-beomeo-ipark-2/cover.jpg",
+    "images": [
+      "images/daegu-beomeo-ipark-2/01.jpg",
+      "images/daegu-beomeo-ipark-2/02.jpg",
+      "images/daegu-beomeo-ipark-2/03.jpg",
+      "images/daegu-beomeo-ipark-2/04.jpg",
+      "images/daegu-beomeo-ipark-2/05.jpg",
+      "images/daegu-beomeo-ipark-2/06.jpg",
+      "images/daegu-beomeo-ipark-2/07.jpg",
+      "images/daegu-beomeo-ipark-2/08.jpg",
+      "images/daegu-beomeo-ipark-2/09.jpg",
+      "images/daegu-beomeo-ipark-2/10.jpg"
+    ]
+  },
+  {
+    "id": "dunsan-xi-ipark",
+    "title": "둔산 자이 아이파크",
+    "client": "HDC현대산업개발",
+    "category": "건축사진",
+    "year": 2025,
+    "description": "단지 전경, 조경 시설 촬영",
+    "cover": "images/dunsan-xi-ipark/cover.jpg",
+    "images": [
+      "images/dunsan-xi-ipark/01.jpg",
+      "images/dunsan-xi-ipark/02.jpg",
+      "images/dunsan-xi-ipark/03.jpg",
+      "images/dunsan-xi-ipark/04.jpg",
+      "images/dunsan-xi-ipark/05.jpg",
+      "images/dunsan-xi-ipark/06.jpg",
+      "images/dunsan-xi-ipark/07.jpg",
+      "images/dunsan-xi-ipark/08.jpg",
+      "images/dunsan-xi-ipark/09.jpg",
+      "images/dunsan-xi-ipark/10.jpg"
+    ]
+  },
+  {
+    "id": "seodaemun-central-ipark",
+    "title": "서대문 센트럴 아이파크",
+    "client": "HDC현대산업개발",
+    "category": "건축사진",
+    "year": 2025,
+    "description": "단지 전경, 조경 시설 촬영",
+    "cover": "images/seodaemun-central-ipark/cover.jpg",
+    "images": [
+      "images/seodaemun-central-ipark/01.jpg",
+      "images/seodaemun-central-ipark/02.jpg",
+      "images/seodaemun-central-ipark/03.jpg",
+      "images/seodaemun-central-ipark/04.jpg",
+      "images/seodaemun-central-ipark/05.jpg",
+      "images/seodaemun-central-ipark/06.jpg",
+      "images/seodaemun-central-ipark/07.jpg",
+      "images/seodaemun-central-ipark/08.jpg",
+      "images/seodaemun-central-ipark/09.jpg",
+      "images/seodaemun-central-ipark/10.jpg"
+    ]
+  },
+  {
+    "id": "seoulforest-ipark-2",
+    "title": "서울숲 2차 아이파크",
+    "client": "HDC현대산업개발",
+    "category": "건축사진",
+    "year": 2025,
+    "description": "단지 전경, 조경 시설 촬영",
+    "cover": "images/seoulforest-ipark-2/cover.jpg",
+    "images": [
+      "images/seoulforest-ipark-2/01.jpg",
+      "images/seoulforest-ipark-2/02.jpg",
+      "images/seoulforest-ipark-2/03.jpg",
+      "images/seoulforest-ipark-2/04.jpg",
+      "images/seoulforest-ipark-2/05.jpg",
+      "images/seoulforest-ipark-2/06.jpg",
+      "images/seoulforest-ipark-2/07.jpg",
+      "images/seoulforest-ipark-2/08.jpg",
+      "images/seoulforest-ipark-2/09.jpg",
+      "images/seoulforest-ipark-2/10.jpg"
+    ]
+  },
+  {
+    "id": "eumseong-ipark",
+    "title": "음성 아이파크",
+    "client": "HDC현대산업개발",
+    "category": "건축사진",
+    "year": 2025,
+    "description": "단지 전경, 조경 시설 촬영",
+    "cover": "images/eumseong-ipark/cover.jpg",
+    "images": [
+      "images/eumseong-ipark/01.jpg",
+      "images/eumseong-ipark/02.jpg",
+      "images/eumseong-ipark/03.jpg",
+      "images/eumseong-ipark/04.jpg",
+      "images/eumseong-ipark/05.jpg",
+      "images/eumseong-ipark/06.jpg",
+      "images/eumseong-ipark/07.jpg",
+      "images/eumseong-ipark/08.jpg",
+      "images/eumseong-ipark/09.jpg",
+      "images/eumseong-ipark/10.jpg"
+    ]
+  },
+  {
+    "id": "jamsil-raemian-ipark",
+    "title": "잠실 래미안 아이파크",
+    "client": "HDC현대산업개발",
+    "category": "건축사진",
+    "year": 2025,
+    "description": "단지 전경, 조경 시설 촬영",
+    "cover": "images/jamsil-raemian-ipark/cover.jpg",
+    "images": [
+      "images/jamsil-raemian-ipark/01.jpg",
+      "images/jamsil-raemian-ipark/02.jpg",
+      "images/jamsil-raemian-ipark/03.jpg",
+      "images/jamsil-raemian-ipark/04.jpg",
+      "images/jamsil-raemian-ipark/05.jpg",
+      "images/jamsil-raemian-ipark/06.jpg",
+      "images/jamsil-raemian-ipark/07.jpg",
+      "images/jamsil-raemian-ipark/08.jpg",
+      "images/jamsil-raemian-ipark/09.jpg",
+      "images/jamsil-raemian-ipark/10.jpg"
+    ]
+  },
+  {
+    "id": "cheongna-ipark",
+    "title": "청라 국제도시 아이파크",
+    "client": "HDC현대산업개발",
+    "category": "건축사진",
+    "year": 2025,
+    "description": "단지 전경, 외부 공간 촬영",
+    "cover": "images/cheongna-ipark/cover.jpg",
+    "images": [
+      "images/cheongna-ipark/01.jpg",
+      "images/cheongna-ipark/02.jpg",
+      "images/cheongna-ipark/03.jpg",
+      "images/cheongna-ipark/04.jpg",
+      "images/cheongna-ipark/05.jpg",
+      "images/cheongna-ipark/06.jpg",
+      "images/cheongna-ipark/07.jpg",
+      "images/cheongna-ipark/08.jpg",
+      "images/cheongna-ipark/09.jpg",
+      "images/cheongna-ipark/10.jpg"
+    ]
+  },
+  {
+    "id": "pyeongtaek-godeok-ipark-2",
+    "title": "평택 고덕 아이파크 2차",
+    "client": "HDC현대산업개발",
+    "category": "건축사진",
+    "year": 2025,
+    "description": "건물 외관, 외부 공간 촬영",
+    "cover": "images/pyeongtaek-godeok-ipark-2/cover.jpg",
+    "images": [
+      "images/pyeongtaek-godeok-ipark-2/01.jpg",
+      "images/pyeongtaek-godeok-ipark-2/02.jpg",
+      "images/pyeongtaek-godeok-ipark-2/03.jpg",
+      "images/pyeongtaek-godeok-ipark-2/04.jpg",
+      "images/pyeongtaek-godeok-ipark-2/05.jpg",
+      "images/pyeongtaek-godeok-ipark-2/06.jpg",
+      "images/pyeongtaek-godeok-ipark-2/07.jpg",
+      "images/pyeongtaek-godeok-ipark-2/08.jpg",
+      "images/pyeongtaek-godeok-ipark-2/09.jpg",
+      "images/pyeongtaek-godeok-ipark-2/10.jpg"
+    ]
+  },
+  {
+    "id": "mukk-black-barley-tea",
+    "title": "mukk 제주 흑보리차",
+    "category": "제품 사진",
+    "year": 2025,
+    "description": "패키지 및 연출 제품 촬영",
+    "cover": "images/mukk-black-barley-tea/cover.jpg",
+    "images": [
+      "images/mukk-black-barley-tea/01.jpg",
+      "images/mukk-black-barley-tea/02.jpg",
+      "images/mukk-black-barley-tea/03.jpg",
+      "images/mukk-black-barley-tea/04.jpg",
+      "images/mukk-black-barley-tea/05.jpg",
+      "images/mukk-black-barley-tea/06.jpg",
+      "images/mukk-black-barley-tea/07.jpg",
+      "images/mukk-black-barley-tea/08.jpg",
+      "images/mukk-black-barley-tea/09.jpg",
+      "images/mukk-black-barley-tea/10.jpg"
+    ]
+  },
+  {
+    "id": "astla-mold",
+    "title": "금형 제품",
+    "client": "ASTLA Coating",
+    "category": "제품 사진",
+    "year": 2025,
+    "description": "금형 제품 촬영",
+    "cover": "images/astla-mold/cover.jpg",
+    "images": [
+      "images/astla-mold/01.jpg",
+      "images/astla-mold/02.jpg",
+      "images/astla-mold/03.jpg",
+      "images/astla-mold/04.jpg",
+      "images/astla-mold/05.jpg",
+      "images/astla-mold/06.jpg",
+      "images/astla-mold/07.jpg",
+      "images/astla-mold/08.jpg",
+      "images/astla-mold/09.jpg",
+      "images/astla-mold/10.jpg"
+    ]
+  },
+  {
+    "id": "youngall-aroma-balm",
+    "title": "Young&All 아로마 밤",
+    "client": "Young&All",
+    "category": "제품 사진",
+    "year": 2025,
+    "description": "패키지 및 연출 제품 촬영",
+    "cover": "images/youngall-aroma-balm/cover.jpg",
+    "images": [
+      "images/youngall-aroma-balm/01.jpg",
+      "images/youngall-aroma-balm/02.jpg",
+      "images/youngall-aroma-balm/03.jpg",
+      "images/youngall-aroma-balm/04.jpg",
+      "images/youngall-aroma-balm/05.jpg",
+      "images/youngall-aroma-balm/06.jpg",
+      "images/youngall-aroma-balm/07.jpg",
+      "images/youngall-aroma-balm/08.jpg",
+      "images/youngall-aroma-balm/09.jpg",
+      "images/youngall-aroma-balm/10.jpg"
+    ]
+  },
+  {
+    "id": "wonis-choice-sun-cushion",
+    "title": "워니스초이스 선쿠션",
+    "category": "제품 사진",
+    "year": 2025,
+    "description": "제품 연출 촬영",
+    "cover": "images/wonis-choice-sun-cushion/cover.jpg",
+    "images": [
+      "images/wonis-choice-sun-cushion/01.jpg",
+      "images/wonis-choice-sun-cushion/02.jpg",
+      "images/wonis-choice-sun-cushion/03.jpg",
+      "images/wonis-choice-sun-cushion/04.jpg",
+      "images/wonis-choice-sun-cushion/05.jpg",
+      "images/wonis-choice-sun-cushion/06.jpg",
+      "images/wonis-choice-sun-cushion/07.jpg",
+      "images/wonis-choice-sun-cushion/08.jpg",
+      "images/wonis-choice-sun-cushion/09.jpg",
+      "images/wonis-choice-sun-cushion/10.jpg"
+    ]
+  },
+  {
     "id": "daejeon-jungchon",
     "title": "대전 중촌 SK VIEW",
     "client": "SK에코플랜트",
