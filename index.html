@@ -228,7 +228,7 @@
         ? `<img class="sbg" loading="lazy" src="${cover}" alt=""><div class="sfr"><img loading="lazy" src="${cover}" alt="${p.title}"></div>`
         : `<img loading="lazy" src="${cover}"${fb} alt="${p.title}">`);
       el.innerHTML = `<div class="thumb">${img}${v.length?'<span class="play"></span>':''}</div>
-        <div class="meta"><h3>${p.title}</h3><span class="sub">${[p.client||p.category, p.year].filter(Boolean).join(' · ')}</span></div>
+        <div class="meta"><h3>${p.title}</h3><span class="sub">${p.client||p.category}</span></div>
         <p class="desc">${p.description||''}</p>`;
       const m = media(p);
       const vi = vlist.indexOf(p);

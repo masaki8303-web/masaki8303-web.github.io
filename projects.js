@@ -7,7 +7,7 @@ window.PROJECTS = [
     "category": "건축사진",
     "year": 2025,
     "description": "건물 외관, 조경 촬영",
-    "cover": "images/gangdong-ipark-the-river/cover.jpg",
+    "cover": "images/covers/gangdong-ipark-the-river.jpg",
     "images": [
       "images/gangdong-ipark-the-river/01.jpg",
       "images/gangdong-ipark-the-river/02.jpg",
@@ -28,7 +28,7 @@ window.PROJECTS = [
     "category": "건축사진",
     "year": 2025,
     "description": "단지 전경, 조경 시설 촬영",
-    "cover": "images/nonsan-ipark/cover.jpg",
+    "cover": "images/covers/nonsan-ipark.jpg",
     "images": [
       "images/nonsan-ipark/01.jpg",
       "images/nonsan-ipark/02.jpg",
@@ -49,7 +49,7 @@ window.PROJECTS = [
     "category": "건축사진",
     "year": 2025,
     "description": "단지 전경, 조경 시설 촬영",
-    "cover": "images/daegu-beomeo-ipark-2/cover.jpg",
+    "cover": "images/covers/daegu-beomeo-ipark-2.jpg",
     "images": [
       "images/daegu-beomeo-ipark-2/01.jpg",
       "images/daegu-beomeo-ipark-2/02.jpg",
@@ -70,7 +70,7 @@ window.PROJECTS = [
     "category": "건축사진",
     "year": 2025,
     "description": "단지 전경, 조경 시설 촬영",
-    "cover": "images/dunsan-xi-ipark/cover.jpg",
+    "cover": "images/covers/dunsan-xi-ipark.jpg",
     "images": [
       "images/dunsan-xi-ipark/01.jpg",
       "images/dunsan-xi-ipark/02.jpg",
@@ -91,7 +91,7 @@ window.PROJECTS = [
     "category": "건축사진",
     "year": 2025,
     "description": "단지 전경, 조경 시설 촬영",
-    "cover": "images/seodaemun-central-ipark/cover.jpg",
+    "cover": "images/covers/seodaemun-central-ipark.jpg",
     "images": [
       "images/seodaemun-central-ipark/01.jpg",
       "images/seodaemun-central-ipark/02.jpg",
@@ -112,7 +112,7 @@ window.PROJECTS = [
     "category": "건축사진",
     "year": 2025,
     "description": "단지 전경, 조경 시설 촬영",
-    "cover": "images/seoulforest-ipark-2/cover.jpg",
+    "cover": "images/covers/seoulforest-ipark-2.jpg",
     "images": [
       "images/seoulforest-ipark-2/01.jpg",
       "images/seoulforest-ipark-2/02.jpg",
@@ -135,7 +135,7 @@ window.PROJECTS = [
     "category": "건축사진",
     "year": 2025,
     "description": "단지 전경, 조경 시설 촬영",
-    "cover": "images/eumseong-ipark/cover.jpg",
+    "cover": "images/covers/eumseong-ipark.jpg",
     "images": [
       "images/eumseong-ipark/01.jpg",
       "images/eumseong-ipark/02.jpg",
@@ -156,7 +156,7 @@ window.PROJECTS = [
     "category": "건축사진",
     "year": 2025,
     "description": "단지 전경, 조경 시설 촬영",
-    "cover": "images/jamsil-raemian-ipark/cover.jpg",
+    "cover": "images/covers/jamsil-raemian-ipark.jpg",
     "images": [
       "images/jamsil-raemian-ipark/01.jpg",
       "images/jamsil-raemian-ipark/02.jpg",
@@ -177,7 +177,7 @@ window.PROJECTS = [
     "category": "건축사진",
     "year": 2025,
     "description": "단지 전경, 외부 공간 촬영",
-    "cover": "images/cheongna-ipark/cover.jpg",
+    "cover": "images/covers/cheongna-ipark.jpg",
     "images": [
       "images/cheongna-ipark/01.jpg",
       "images/cheongna-ipark/02.jpg",
@@ -198,7 +198,7 @@ window.PROJECTS = [
     "category": "건축사진",
     "year": 2025,
     "description": "건물 외관, 외부 공간 촬영",
-    "cover": "images/pyeongtaek-godeok-ipark-2/cover.jpg",
+    "cover": "images/covers/pyeongtaek-godeok-ipark-2.jpg",
     "images": [
       "images/pyeongtaek-godeok-ipark-2/01.jpg",
       "images/pyeongtaek-godeok-ipark-2/02.jpg",
@@ -218,7 +218,7 @@ window.PROJECTS = [
     "category": "제품 사진",
     "year": 2025,
     "description": "패키지 및 연출 제품 촬영",
-    "cover": "images/mukk-black-barley-tea/cover.jpg",
+    "cover": "images/covers/mukk-black-barley-tea.jpg",
     "images": [
       "images/mukk-black-barley-tea/01.jpg",
       "images/mukk-black-barley-tea/02.jpg",
@@ -239,7 +239,7 @@ window.PROJECTS = [
     "category": "제품 사진",
     "year": 2025,
     "description": "금형 제품 촬영",
-    "cover": "images/astla-mold/cover.jpg",
+    "cover": "images/covers/astla-mold.jpg",
     "images": [
       "images/astla-mold/01.jpg",
       "images/astla-mold/02.jpg",
@@ -260,7 +260,7 @@ window.PROJECTS = [
     "category": "제품 사진",
     "year": 2025,
     "description": "패키지 및 연출 제품 촬영",
-    "cover": "images/youngall-aroma-balm/cover.jpg",
+    "cover": "images/covers/youngall-aroma-balm.jpg",
     "images": [
       "images/youngall-aroma-balm/01.jpg",
       "images/youngall-aroma-balm/02.jpg",
@@ -280,7 +280,7 @@ window.PROJECTS = [
     "category": "제품 사진",
     "year": 2025,
     "description": "제품 연출 촬영",
-    "cover": "images/wonis-choice-sun-cushion/cover.jpg",
+    "cover": "images/covers/wonis-choice-sun-cushion.jpg",
     "images": [
       "images/wonis-choice-sun-cushion/01.jpg",
       "images/wonis-choice-sun-cushion/02.jpg",
@@ -301,7 +301,7 @@ window.PROJECTS = [
     "category": "건축사진",
     "year": 2025,
     "description": "단지 전경, 조경 시설 촬영",
-    "cover": "images/daejeon-jungchon/cover.jpg",
+    "cover": "images/covers/daejeon-jungchon.jpg",
     "images": [
       "images/daejeon-jungchon/01.jpg",
       "images/daejeon-jungchon/02.jpg",
@@ -322,7 +322,7 @@ window.PROJECTS = [
     "category": "건축사진",
     "year": 2025,
     "description": "단지 전경, 조경 시설 촬영",
-    "cover": "images/osan-skview-2/cover.jpg",
+    "cover": "images/covers/osan-skview-2.jpg",
     "images": [
       "images/osan-skview-2/01.jpg",
       "images/osan-skview-2/02.jpg",
@@ -343,7 +343,7 @@ window.PROJECTS = [
     "category": "건축사진",
     "year": 2025,
     "description": "단지 전경, 조경 시설 촬영",
-    "cover": "images/yangjeong-xi-thesharp/cover.jpg",
+    "cover": "images/covers/yangjeong-xi-thesharp.jpg",
     "images": [
       "images/yangjeong-xi-thesharp/01.jpg",
       "images/yangjeong-xi-thesharp/02.jpg",
@@ -364,7 +364,7 @@ window.PROJECTS = [
     "category": "건축사진",
     "year": 2024,
     "description": "건물 외관, 옥상정원·공개공지 촬영",
-    "cover": "images/cheongna-skv1/cover.jpg",
+    "cover": "images/covers/cheongna-skv1.jpg",
     "images": [
       "images/cheongna-skv1/01.jpg",
       "images/cheongna-skv1/02.jpg",
@@ -385,7 +385,7 @@ window.PROJECTS = [
     "category": "건축사진",
     "year": 2024,
     "description": "단지 전경, 조경 시설 촬영",
-    "cover": "images/osan-skview-1/cover.jpg",
+    "cover": "images/covers/osan-skview-1.jpg",
     "images": [
       "images/osan-skview-1/01.jpg",
       "images/osan-skview-1/02.jpg",
@@ -406,7 +406,7 @@ window.PROJECTS = [
     "category": "건축사진",
     "year": 2024,
     "description": "물류센터 전경, 주요 시설 촬영",
-    "cover": "images/gimpo-logistics/cover.jpg",
+    "cover": "images/covers/gimpo-logistics.jpg",
     "images": [
       "images/gimpo-logistics/01.jpg",
       "images/gimpo-logistics/02.jpg",
@@ -427,7 +427,7 @@ window.PROJECTS = [
     "category": "건축사진",
     "year": 2024,
     "description": "단지 전경, 조경 시설 촬영",
-    "cover": "images/hakik-skview/cover.jpg",
+    "cover": "images/covers/hakik-skview.jpg",
     "images": [
       "images/hakik-skview/01.jpg",
       "images/hakik-skview/02.jpg",
@@ -448,7 +448,7 @@ window.PROJECTS = [
     "category": "건축사진",
     "year": 2024,
     "description": "건물 외관, 조경층 촬영",
-    "cover": "images/dongseongro-leaders-view/cover.jpg",
+    "cover": "images/covers/dongseongro-leaders-view.jpg",
     "images": [
       "images/dongseongro-leaders-view/01.jpg",
       "images/dongseongro-leaders-view/02.jpg",
@@ -469,7 +469,7 @@ window.PROJECTS = [
     "category": "건축사진",
     "year": 2024,
     "description": "건물 외관, 옥상정원·공개공지 촬영",
-    "cover": "images/geumjeong-v1-center/cover.jpg",
+    "cover": "images/covers/geumjeong-v1-center.jpg",
     "images": [
       "images/geumjeong-v1-center/01.jpg",
       "images/geumjeong-v1-center/02.jpg",
@@ -490,7 +490,7 @@ window.PROJECTS = [
     "category": "건축사진",
     "year": 2024,
     "description": "단지 전경, 조경 시설 촬영",
-    "cover": "images/pyeongchon-trigia/cover.jpg",
+    "cover": "images/covers/pyeongchon-trigia.jpg",
     "images": [
       "images/pyeongchon-trigia/01.jpg",
       "images/pyeongchon-trigia/02.jpg",
@@ -511,7 +511,7 @@ window.PROJECTS = [
     "category": "건축사진",
     "year": 2024,
     "description": "단지 전경, 조경 시설 촬영",
-    "cover": "images/daegu-dalseo/cover.jpg",
+    "cover": "images/covers/daegu-dalseo.jpg",
     "images": [
       "images/daegu-dalseo/01.jpg",
       "images/daegu-dalseo/02.jpg",
@@ -532,7 +532,7 @@ window.PROJECTS = [
     "category": "건축사진",
     "year": 2024,
     "description": "단지 전경, 조경 시설 촬영",
-    "cover": "images/define-centum/cover.jpg",
+    "cover": "images/covers/define-centum.jpg",
     "images": [
       "images/define-centum/01.jpg",
       "images/define-centum/02.jpg",
@@ -553,7 +553,7 @@ window.PROJECTS = [
     "category": "건축사진",
     "year": 2024,
     "description": "단지 전경, 조경 시설 촬영",
-    "cover": "images/cheongju-skview-xi/cover.jpg",
+    "cover": "images/covers/cheongju-skview-xi.jpg",
     "images": [
       "images/cheongju-skview-xi/01.jpg",
       "images/cheongju-skview-xi/02.jpg",
@@ -574,7 +574,7 @@ window.PROJECTS = [
     "category": "건축사진",
     "year": 2024,
     "description": "건물 외관, 정원·조경 시설 촬영",
-    "cover": "images/dongtan-lakeone/cover.jpg",
+    "cover": "images/covers/dongtan-lakeone.jpg",
     "images": [
       "images/dongtan-lakeone/01.jpg",
       "images/dongtan-lakeone/02.jpg",
@@ -595,7 +595,7 @@ window.PROJECTS = [
     "category": "건축사진",
     "year": 2022,
     "description": "단지 전경, 조경 시설 촬영 (주간·야간, 드론)",
-    "cover": "images/gwangju-gyerim/cover.jpg",
+    "cover": "images/covers/gwangju-gyerim.jpg",
     "images": [
       "images/gwangju-gyerim/01.jpg",
       "images/gwangju-gyerim/02.jpg",
@@ -616,7 +616,7 @@ window.PROJECTS = [
     "category": "건축사진",
     "year": 2022,
     "description": "단지 전경, 조경 시설 촬영 (주간·야간, 드론)",
-    "cover": "images/daejeon-sinheung/cover.jpg",
+    "cover": "images/covers/daejeon-sinheung.jpg",
     "images": [
       "images/daejeon-sinheung/01.jpg",
       "images/daejeon-sinheung/02.jpg",
@@ -637,7 +637,7 @@ window.PROJECTS = [
     "category": "건축사진",
     "year": 2022,
     "description": "단지 전경, 조경 시설 촬영 (주간·야간, 드론)",
-    "cover": "images/luwon-city-2/cover.jpg",
+    "cover": "images/covers/luwon-city-2.jpg",
     "images": [
       "images/luwon-city-2/01.jpg",
       "images/luwon-city-2/02.jpg",
@@ -658,7 +658,7 @@ window.PROJECTS = [
     "category": "건축사진",
     "year": 2022,
     "description": "단지 전경, 조경 시설 촬영 (주간·야간)",
-    "cover": "images/mapo-the-classy/cover.jpg",
+    "cover": "images/covers/mapo-the-classy.jpg",
     "images": [
       "images/mapo-the-classy/01.jpg",
       "images/mapo-the-classy/02.jpg",
@@ -679,7 +679,7 @@ window.PROJECTS = [
     "category": "건축사진",
     "year": 2022,
     "description": "단지 전경, 조경 시설 촬영 (주간·야간, 드론)",
-    "cover": "images/maegyo-station/cover.jpg",
+    "cover": "images/covers/maegyo-station.jpg",
     "images": [
       "images/maegyo-station/01.jpg",
       "images/maegyo-station/02.jpg",
@@ -700,7 +700,7 @@ window.PROJECTS = [
     "category": "건축사진",
     "year": 2022,
     "description": "단지 전경, 조경 시설 촬영 (주간·야간, 드론)",
-    "cover": "images/bupyeong-haemoro/cover.jpg",
+    "cover": "images/covers/bupyeong-haemoro.jpg",
     "images": [
       "images/bupyeong-haemoro/01.jpg",
       "images/bupyeong-haemoro/02.jpg",
@@ -721,7 +721,7 @@ window.PROJECTS = [
     "category": "건축사진",
     "year": 2022,
     "description": "건물 외관, 외부 조경 촬영 (주간·야간, 드론)",
-    "cover": "images/andong-skbio/cover.jpg",
+    "cover": "images/covers/andong-skbio.jpg",
     "images": [
       "images/andong-skbio/01.jpg",
       "images/andong-skbio/02.jpg",
@@ -742,7 +742,7 @@ window.PROJECTS = [
     "category": "건축사진",
     "year": 2022,
     "description": "단지 전경, 조경 시설 촬영 (주간, 드론)",
-    "cover": "images/unseo-skycity-1/cover.jpg",
+    "cover": "images/covers/unseo-skycity-1.jpg",
     "images": [
       "images/unseo-skycity-1/01.jpg",
       "images/unseo-skycity-1/02.jpg",
@@ -763,7 +763,7 @@ window.PROJECTS = [
     "category": "건축사진",
     "year": 2022,
     "description": "단지 전경, 조경 시설 촬영 (주간·야간, 드론)",
-    "cover": "images/unseo-skycity-2/cover.jpg",
+    "cover": "images/covers/unseo-skycity-2.jpg",
     "images": [
       "images/unseo-skycity-2/01.jpg",
       "images/unseo-skycity-2/02.jpg",
