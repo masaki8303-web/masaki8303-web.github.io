@@ -87,6 +87,14 @@
   .lb-top button,.lb-nav button{background:none;border:0;color:#eee;font:inherit;cursor:pointer;font-size:15px}
   .lb-stage{flex:1;display:flex;align-items:center;justify-content:center;padding:0 72px;min-height:0}
   .lb-stage img{max-height:100%;max-width:100%;object-fit:contain}
+  .lb-stage iframe{width:min(100%,calc((100vh - 160px)*16/9));aspect-ratio:16/9;border:0;background:#000}
+  .thumb .play{position:absolute;left:50%;top:50%;width:64px;height:64px;margin:-32px 0 0 -32px;border-radius:50%;background:rgba(0,0,0,.55);pointer-events:none}
+  .thumb .play:after{content:"";position:absolute;left:26px;top:20px;border-style:solid;border-width:12px 0 12px 20px;border-color:transparent transparent transparent #fff}
+  .thumb{position:relative}
+  .thumb .sbg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:blur(18px) brightness(.6);transform:scale(1.15)}
+  .thumb .sfr{position:absolute;top:0;bottom:0;left:50%;transform:translateX(-50%);aspect-ratio:9/16;overflow:hidden}
+  .card .thumb .sfr img{width:100%;height:100%;object-fit:cover}
+  .lb-stage iframe.short{width:auto;height:min(100%,calc(100vw*16/9 - 40px));aspect-ratio:9/16}
   .lb-nav{position:absolute;top:50%;left:0;right:0;display:flex;justify-content:space-between;padding:0 18px;pointer-events:none}
   .lb-nav button{pointer-events:auto;font-size:34px;opacity:.7;padding:10px}
   .lb-desc{padding:16px 28px 26px;max-width:760px;font-size:14px;color:#aaa}
@@ -171,7 +179,7 @@
 
 <div class="lb" id="lb" aria-hidden="true">
   <div class="lb-top"><span id="lbTitle"></span><span><span id="lbCount"></span> &nbsp; <button id="lbClose" aria-label="닫기">닫기 ✕</button></span></div>
-  <div class="lb-stage"><img id="lbImg" alt=""></div>
+  <div class="lb-stage" id="lbStage"><img id="lbImg" alt=""></div>
   <div class="lb-nav"><button id="lbPrev" aria-label="이전">‹</button><button id="lbNext" aria-label="다음">›</button></div>
   <div class="lb-desc" id="lbDesc"></div>
 </div>
@@ -180,24 +188,35 @@
 <script>
 (function(){
   const P = (window.PROJECTS || []).slice().sort((a,b)=> (b.year||0)-(a.year||0));
-  const CATS = ["전체","건축사진","건축영상","제품 사진","행사 사진","AI 콘텐츠"];
+  const CATS = ["전체","건축사진","가로형 영상","숏폼","제품 사진","행사 사진","AI 콘텐츠"];
   const grid = document.getElementById('grid'), filters = document.getElementById('filters');
   document.getElementById('yr').textContent = new Date().getFullYear();
 
   // hero: first project flagged hero, else first image
-  const heroP = P.find(p=>p.hero && p.images.length) || P.find(p=>p.images.length);
+  const heroP = P.find(p=>p.hero && (p.images||[]).length) || P.find(p=>(p.images||[]).length);
   if (heroP) { const h=document.getElementById('heroImg'); h.src = heroP.heroImage || heroP.images[0]; h.hidden = false; }
 
+  // YouTube: project.youtube = "URL" 또는 ["URL", ...]
+  function ytId(u){ const m=String(u).match(/(?:youtu\.be\/|v=|embed\/|shorts\/|live\/)([\w-]{11})/); return m?m[1]:(/^[\w-]{11}$/.test(u)?u:null); }
+  function isShort(p){ return p.category==="숏폼" || [].concat(p.youtube||[]).some(u=>/shorts\//.test(u)); }
+  function vids(p){ return [].concat(p.youtube||[]).map(ytId).filter(Boolean); }
+  function media(p){ return [...[p.cover,...(p.images||[])].filter(Boolean).filter((v,i,a)=>a.indexOf(v)===i).map(src=>({src})), ...vids(p).map(id=>({yt:id,short:isShort(p)}))]; }
   function render(cat){
     grid.innerHTML = '';
     P.filter(p => cat==="전체" || p.category===cat).forEach(p=>{
       const el = document.createElement('article');
       el.className = 'card';
-      const cover = p.cover || p.images[0];
-      el.innerHTML = `<div class="thumb">${cover?`<img loading="lazy" src="${cover}" alt="${p.title}">`:`<div class="empty">이미지 준비 중</div>`}</div>
+      const v = vids(p), sh = isShort(p);
+      const cover = p.cover || (p.images||[])[0] || (v[0] && `https://i.ytimg.com/vi/${v[0]}/${sh?'hqdefault':'maxresdefault'}.jpg`);
+      const fb = v[0] && !sh ? ` onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${v[0]}/hqdefault.jpg'"` : '';
+      const img = !cover ? `<div class="empty">이미지 준비 중</div>` : (sh && !p.cover
+        ? `<img class="sbg" loading="lazy" src="${cover}" alt=""><div class="sfr"><img loading="lazy" src="${cover}" alt="${p.title}"></div>`
+        : `<img loading="lazy" src="${cover}"${fb} alt="${p.title}">`);
+      el.innerHTML = `<div class="thumb">${img}${v.length?'<span class="play"></span>':''}</div>
         <div class="meta"><h3>${p.title}</h3><span class="sub">${p.client||p.category} · ${p.year||''}</span></div>
         <p class="desc">${p.description||''}</p>`;
-      if (p.images.length) el.onclick = ()=>openLB({...p, images:[p.cover,...p.images].filter(Boolean)},0);
+      const m = media(p);
+      if (m.length) el.onclick = ()=>openLB(p, m, (!p.images||!p.images.length) && v.length ? m.findIndex(x=>x.yt) : 0);
       grid.appendChild(el);
     });
   }
@@ -212,13 +231,20 @@
   // lightbox
   const lb=document.getElementById('lb'), lbImg=document.getElementById('lbImg');
   // lightbox: cover first, then photos
-  let cur=null, idx=0;
-  function show(){ lbImg.src=cur.images[idx]; document.getElementById('lbCount').textContent=`${idx+1} / ${cur.images.length}`; }
-  function openLB(p,i){ cur=p; idx=i; document.getElementById('lbTitle').textContent=`${p.title} — ${p.client||''}`; document.getElementById('lbDesc').textContent=p.description||''; show(); lb.classList.add('open'); document.body.style.overflow='hidden'; }
-  function close(){ lb.classList.remove('open'); document.body.style.overflow=''; }
+  let cur=null, idx=0, items=[];
+  const stage=document.getElementById('lbStage');
+  function show(){
+    const it=items[idx]; stage.querySelectorAll('iframe').forEach(f=>f.remove());
+    if(it.yt){ lbImg.hidden=true; const f=document.createElement('iframe'); f.src=`https://www.youtube-nocookie.com/embed/${it.yt}?autoplay=1&rel=0`; f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen=true; if(it.short) f.className='short'; stage.appendChild(f); }
+    else { lbImg.hidden=false; lbImg.src=it.src; }
+    document.getElementById('lbCount').textContent = items.length>1 ? `${idx+1} / ${items.length}` : '';
+    const nav=document.querySelector('.lb-nav'); nav.style.display = items.length>1 ? '' : 'none';
+  }
+  function openLB(p,m,i){ cur=p; items=m; idx=Math.max(0,i); document.getElementById('lbTitle').textContent=`${p.title} — ${p.client||''}`; document.getElementById('lbDesc').textContent=p.description||''; show(); lb.classList.add('open'); document.body.style.overflow='hidden'; }
+  function close(){ lb.classList.remove('open'); stage.querySelectorAll('iframe').forEach(f=>f.remove()); document.body.style.overflow=''; }
   document.getElementById('lbClose').onclick=close;
-  document.getElementById('lbPrev').onclick=()=>{idx=(idx-1+cur.images.length)%cur.images.length;show()};
-  document.getElementById('lbNext').onclick=()=>{idx=(idx+1)%cur.images.length;show()};
+  document.getElementById('lbPrev').onclick=()=>{idx=(idx-1+items.length)%items.length;show()};
+  document.getElementById('lbNext').onclick=()=>{idx=(idx+1)%items.length;show()};
   document.addEventListener('keydown',e=>{ if(!lb.classList.contains('open'))return;
     if(e.key==='Escape')close(); if(e.key==='ArrowRight')document.getElementById('lbNext').click(); if(e.key==='ArrowLeft')document.getElementById('lbPrev').click(); });
 
