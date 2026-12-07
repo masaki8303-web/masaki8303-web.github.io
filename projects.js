@@ -124,7 +124,9 @@ window.PROJECTS = [
       "images/seoulforest-ipark-2/08.jpg",
       "images/seoulforest-ipark-2/09.jpg",
       "images/seoulforest-ipark-2/10.jpg"
-    ]
+    ],
+    "hero": true,
+    "heroImage": "images/seoulforest-ipark-2/hero.jpg"
   },
   {
     "id": "eumseong-ipark",
@@ -605,9 +607,7 @@ window.PROJECTS = [
       "images/gwangju-gyerim/08.jpg",
       "images/gwangju-gyerim/09.jpg",
       "images/gwangju-gyerim/10.jpg"
-    ],
-    "hero": true,
-    "heroImage": "images/gwangju-gyerim/01.jpg"
+    ]
   },
   {
     "id": "daejeon-sinheung",
