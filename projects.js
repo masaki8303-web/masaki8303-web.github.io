@@ -780,7 +780,7 @@ window.PROJECTS = [
   {
     "id": "yt-CTn2KeeEvn8",
     "title": "",
-    "client": "HDC현대산업개발",
+    "client": "IPARK현대산업개발",
     "category": "가로형 영상",
     "youtube": "https://www.youtube.com/watch?v=CTn2KeeEvn8",
     "images": []
@@ -788,7 +788,7 @@ window.PROJECTS = [
   {
     "id": "yt-QBdrVfPYmA0",
     "title": "",
-    "client": "HDC현대산업개발",
+    "client": "IPARK현대산업개발",
     "category": "가로형 영상",
     "youtube": "https://www.youtube.com/watch?v=QBdrVfPYmA0",
     "images": []
@@ -796,7 +796,7 @@ window.PROJECTS = [
   {
     "id": "yt-rixXaP_XyKs",
     "title": "",
-    "client": "HDC현대산업개발",
+    "client": "IPARK현대산업개발",
     "category": "가로형 영상",
     "youtube": "https://www.youtube.com/watch?v=rixXaP_XyKs",
     "images": []
@@ -804,7 +804,7 @@ window.PROJECTS = [
   {
     "id": "yt-B5aBFnmZh2U",
     "title": "",
-    "client": "HDC현대산업개발",
+    "client": "IPARK현대산업개발",
     "category": "가로형 영상",
     "youtube": "https://www.youtube.com/watch?v=B5aBFnmZh2U",
     "images": []
@@ -812,7 +812,7 @@ window.PROJECTS = [
   {
     "id": "yt-s7-Dx2WODng",
     "title": "",
-    "client": "HDC현대산업개발",
+    "client": "IPARK현대산업개발",
     "category": "가로형 영상",
     "youtube": "https://www.youtube.com/watch?v=s7-Dx2WODng",
     "images": []
@@ -820,7 +820,7 @@ window.PROJECTS = [
   {
     "id": "yt-ksh20S4NxoY",
     "title": "",
-    "client": "HDC현대산업개발",
+    "client": "IPARK현대산업개발",
     "category": "가로형 영상",
     "youtube": "https://www.youtube.com/watch?v=ksh20S4NxoY",
     "images": []
@@ -828,7 +828,7 @@ window.PROJECTS = [
   {
     "id": "yt-JHHTxl3Y770",
     "title": "",
-    "client": "HDC현대산업개발",
+    "client": "IPARK현대산업개발",
     "category": "가로형 영상",
     "youtube": "https://www.youtube.com/watch?v=JHHTxl3Y770",
     "images": []
@@ -836,7 +836,7 @@ window.PROJECTS = [
   {
     "id": "yt-bUaXtk8oH6E",
     "title": "",
-    "client": "HDC현대산업개발",
+    "client": "IPARK현대산업개발",
     "category": "가로형 영상",
     "youtube": "https://www.youtube.com/watch?v=bUaXtk8oH6E",
     "images": []
@@ -844,7 +844,7 @@ window.PROJECTS = [
   {
     "id": "yt-9g7V4D2qHRs",
     "title": "",
-    "client": "HDC현대산업개발",
+    "client": "IPARK현대산업개발",
     "category": "가로형 영상",
     "youtube": "https://www.youtube.com/watch?v=9g7V4D2qHRs",
     "images": []
@@ -852,7 +852,7 @@ window.PROJECTS = [
   {
     "id": "yt-s2kXzJlNp3I",
     "title": "",
-    "client": "HDC현대산업개발",
+    "client": "IPARK현대산업개발",
     "category": "가로형 영상",
     "youtube": "https://www.youtube.com/watch?v=s2kXzJlNp3I",
     "images": []
@@ -860,7 +860,7 @@ window.PROJECTS = [
   {
     "id": "yt--A_W5wyCDRs",
     "title": "",
-    "client": "HDC현대산업개발",
+    "client": "IPARK현대산업개발",
     "category": "가로형 영상",
     "youtube": "https://www.youtube.com/watch?v=-A_W5wyCDRs",
     "images": []
@@ -868,7 +868,7 @@ window.PROJECTS = [
   {
     "id": "yt-E3TpZne-y1Y",
     "title": "",
-    "client": "HDC현대산업개발",
+    "client": "IPARK현대산업개발",
     "category": "가로형 영상",
     "youtube": "https://www.youtube.com/watch?v=E3TpZne-y1Y",
     "images": []
@@ -876,7 +876,7 @@ window.PROJECTS = [
   {
     "id": "yt-agWVs5sLCQ8",
     "title": "",
-    "client": "HDC현대산업개발",
+    "client": "IPARK현대산업개발",
     "category": "가로형 영상",
     "youtube": "https://www.youtube.com/watch?v=agWVs5sLCQ8",
     "images": []
@@ -884,7 +884,7 @@ window.PROJECTS = [
   {
     "id": "yt-FH3Aw6jyLNY",
     "title": "",
-    "client": "HDC현대산업개발",
+    "client": "IPARK현대산업개발",
     "category": "가로형 영상",
     "youtube": "https://www.youtube.com/watch?v=FH3Aw6jyLNY",
     "images": []
@@ -892,7 +892,7 @@ window.PROJECTS = [
   {
     "id": "yt-KC5XwSEPIcU",
     "title": "",
-    "client": "HDC현대산업개발",
+    "client": "IPARK현대산업개발",
     "category": "가로형 영상",
     "youtube": "https://www.youtube.com/watch?v=KC5XwSEPIcU",
     "images": []
@@ -900,7 +900,7 @@ window.PROJECTS = [
   {
     "id": "yt-nH_M0QlIKR8",
     "title": "",
-    "client": "HDC현대산업개발",
+    "client": "IPARK현대산업개발",
     "category": "가로형 영상",
     "youtube": "https://www.youtube.com/watch?v=nH_M0QlIKR8",
     "images": []
@@ -908,7 +908,7 @@ window.PROJECTS = [
   {
     "id": "yt-QgSYgjyfeT0",
     "title": "",
-    "client": "HDC현대산업개발",
+    "client": "IPARK현대산업개발",
     "category": "가로형 영상",
     "youtube": "https://www.youtube.com/watch?v=QgSYgjyfeT0",
     "images": []
@@ -916,7 +916,7 @@ window.PROJECTS = [
   {
     "id": "yt-IR9KR3Bi0nM",
     "title": "",
-    "client": "HDC현대산업개발",
+    "client": "IPARK현대산업개발",
     "category": "가로형 영상",
     "youtube": "https://www.youtube.com/watch?v=IR9KR3Bi0nM",
     "images": []
@@ -924,7 +924,7 @@ window.PROJECTS = [
   {
     "id": "yt-UTiQGvZVLpA",
     "title": "",
-    "client": "HDC현대산업개발",
+    "client": "IPARK현대산업개발",
     "category": "가로형 영상",
     "youtube": "https://www.youtube.com/watch?v=UTiQGvZVLpA",
     "images": []
