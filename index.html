@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>A'DAM Studio — 건축 · 제품 · 행사 사진과 영상</title>
+<meta name="description" content="A'DAM Studio는 건축사진, 건축영상, 제품 사진, 행사 사진, AI 콘텐츠를 제작합니다.">
+<meta property="og:title" content="A'DAM Studio">
+<meta property="og:description" content="건축사진 · 건축영상 · 제품 · 행사 · AI 콘텐츠">
+<meta property="og:type" content="website">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+  :root{
+    --ink:#141414; --paper:#f4f2ee; --mute:#7a766f; --line:#d9d5cd; --accent:#b4532a;
+    --max:1320px;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:Pretendard,-apple-system,"Apple SD Gothic Neo",sans-serif;background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased;word-break:keep-all}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%}
+  .wrap{max-width:var(--max);margin:0 auto;padding:0 28px}
+
+  /* nav */
+  header{position:fixed;inset:0 0 auto 0;z-index:20;transition:background .3s,color .3s;color:#fff}
+  header.solid{background:rgba(244,242,238,.94);backdrop-filter:blur(8px);color:var(--ink);border-bottom:1px solid var(--line)}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .logo{font-weight:800;letter-spacing:.02em;font-size:19px}
+  .logo span{font-weight:300}
+  nav a{margin-left:28px;font-size:14px;letter-spacing:.04em;opacity:.85}
+  nav a:hover{opacity:1}
+
+  /* hero */
+  .hero{position:relative;height:100svh;min-height:560px;color:#fff;overflow:hidden;background:#222}
+  .hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+  .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.25) 0%,rgba(0,0,0,0) 35%,rgba(0,0,0,.55) 100%)}
+  .hero .wrap{position:relative;z-index:2;height:100%;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:72px}
+  .hero h1{font-size:clamp(40px,7vw,96px);line-height:1.02;font-weight:800;letter-spacing:-.02em}
+  .hero p{margin-top:18px;font-size:clamp(15px,1.6vw,19px);max-width:560px;opacity:.9}
+  .hero .tags{margin-top:28px;display:flex;flex-wrap:wrap;gap:8px}
+  .hero .tags span{border:1px solid rgba(255,255,255,.55);border-radius:99px;padding:5px 14px;font-size:13px}
+
+  section{padding:120px 0}
+  .eyebrow{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--mute);margin-bottom:14px}
+  h2{font-size:clamp(28px,3.6vw,46px);line-height:1.15;font-weight:700;letter-spacing:-.015em}
+
+  /* work */
+  .work-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:44px}
+  .filters{display:flex;flex-wrap:wrap;gap:6px}
+  .filters button{font:inherit;font-size:14px;background:none;border:1px solid var(--line);border-radius:99px;padding:7px 16px;cursor:pointer;color:var(--ink)}
+  .filters button.on{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(380px,1fr));gap:28px}
+  .card{cursor:pointer}
+  .card .thumb{aspect-ratio:4/3;overflow:hidden;background:#dcd8d0;position:relative}
+  .card .thumb img{width:100%;height:100%;object-fit:cover;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+  .card:hover .thumb img{transform:scale(1.04)}
+  .card .empty{position:absolute;inset:0;display:grid;place-items:center;color:var(--mute);font-size:14px}
+  .card .meta{display:flex;justify-content:space-between;gap:12px;padding-top:14px}
+  .card h3{font-size:18px;font-weight:600}
+  .card .sub{font-size:13px;color:var(--mute);white-space:nowrap}
+
+  /* about */
+  .about{background:var(--ink);color:var(--paper)}
+  .about .eyebrow{color:#9c978e}
+  .about-grid{display:grid;grid-template-columns:1.1fr 1fr;gap:80px}
+  .about p.lead{margin-top:24px;font-size:17px;color:#cfcac1;max-width:520px}
+  .services{list-style:none;border-top:1px solid #333}
+  .services li{display:grid;grid-template-columns:44px 1fr;padding:22px 0;border-bottom:1px solid #333}
+  .services li b{font-weight:600;font-size:18px;display:block}
+  .services li small{color:#9c978e;font-size:14px}
+  .services li i{font-style:normal;color:var(--accent);font-size:13px;padding-top:4px}
+
+  /* contact */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:80px;align-items:end}
+  .contact dl{display:grid;grid-template-columns:110px 1fr;row-gap:18px;font-size:17px}
+  .contact dt{color:var(--mute);font-size:13px;letter-spacing:.12em;text-transform:uppercase;padding-top:4px}
+  .contact dd a{border-bottom:1px solid var(--line)}
+  .contact dd a:hover{border-color:var(--ink)}
+  footer{border-top:1px solid var(--line);padding:28px 0;font-size:13px;color:var(--mute)}
+  footer .wrap{display:flex;justify-content:space-between}
+
+  /* lightbox */
+  .lb{position:fixed;inset:0;z-index:50;background:rgba(12,12,12,.97);color:#eee;display:none;flex-direction:column}
+  .lb.open{display:flex}
+  .lb-top{display:flex;justify-content:space-between;align-items:center;padding:18px 28px;font-size:14px}
+  .lb-top button,.lb-nav button{background:none;border:0;color:#eee;font:inherit;cursor:pointer;font-size:15px}
+  .lb-stage{flex:1;display:flex;align-items:center;justify-content:center;padding:0 72px;min-height:0}
+  .lb-stage img{max-height:100%;max-width:100%;object-fit:contain}
+  .lb-nav{position:absolute;top:50%;left:0;right:0;display:flex;justify-content:space-between;padding:0 18px;pointer-events:none}
+  .lb-nav button{pointer-events:auto;font-size:34px;opacity:.7;padding:10px}
+  .lb-desc{padding:16px 28px 26px;max-width:760px;font-size:14px;color:#aaa}
+
+  @media (max-width:860px){
+    nav a:not(:last-child){display:none}
+    .grid{grid-template-columns:1fr}
+    .about-grid,.contact-grid{grid-template-columns:1fr;gap:48px}
+    section{padding:84px 0}
+    .lb-stage{padding:0 12px}
+  }
+</style>
+</head>
+<body>
+
+<header id="hdr">
+  <div class="wrap">
+    <a href="#top" class="logo">A'DAM <span>Studio</span></a>
+    <nav>
+      <a href="#work">Work</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top" style="padding:0">
+  <img id="heroImg" alt="" src="">
+  <div class="wrap">
+    <div class="eyebrow" style="color:rgba(255,255,255,.75)">Architecture · Product · Event · AI</div>
+    <h1>공간의 가치를<br>한 장으로.</h1>
+    <p id="heroCopy">건축의 구조와 빛, 제품의 디테일, 현장의 순간을 정확하게 기록합니다.</p>
+    <div class="tags"><span>건축사진</span><span>건축영상</span><span>제품 사진</span><span>행사 사진</span><span>AI 콘텐츠</span></div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <div class="work-head">
+      <div>
+        <div class="eyebrow">Selected Work</div>
+        <h2>포트폴리오</h2>
+      </div>
+      <div class="filters" id="filters"></div>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div>
+      <div class="eyebrow">About</div>
+      <h2>A'DAM Studio</h2>
+      <p class="lead" id="aboutCopy">A'DAM Studio는 건축과 공간을 중심으로 사진과 영상을 만드는 스튜디오입니다. 지상과 드론 촬영을 함께 운용해 단지의 규모부터 마감의 질감까지 한 흐름으로 담아내고, 제품·행사 촬영과 AI 기반 콘텐츠까지 브랜드에 필요한 비주얼을 한 곳에서 제작합니다.</p>
+    </div>
+    <ul class="services">
+      <li><i>01</i><div><b>건축사진</b><small>아파트 단지 · 상업시설 · 인테리어 · 드론 항공</small></div></li>
+      <li><i>02</i><div><b>건축영상</b><small>단지 홍보영상 · 준공 기록 · 시네마틱 드론</small></div></li>
+      <li><i>03</i><div><b>제품 사진</b><small>상세페이지 · 누끼 · 연출 컷</small></div></li>
+      <li><i>04</i><div><b>행사 사진</b><small>기업 행사 · 세미나 · 오픈 행사 현장 스케치</small></div></li>
+      <li><i>05</i><div><b>AI 콘텐츠</b><small>AI 이미지 · 영상 기반 홍보 콘텐츠 제작</small></div></li>
+    </ul>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap contact-grid">
+    <div>
+      <div class="eyebrow">Contact</div>
+      <h2>촬영 문의는<br>편하게 연락 주세요.</h2>
+    </div>
+    <dl>
+      <dt>Email</dt><dd><a href="mailto:cb_photo@tmgp.co.kr">cb_photo@tmgp.co.kr</a></dd>
+      <dt>Phone</dt><dd><a href="tel:01099931600">010-9993-1600</a></dd>
+      <dt>Instagram</dt><dd><a href="https://www.instagram.com/adam_studio.official/" target="_blank" rel="noopener">@adam_studio.official</a></dd>
+    </dl>
+  </div>
+</section>
+
+<footer><div class="wrap"><span>© <span id="yr"></span> A'DAM Studio</span><span>Architecture · Product · Event · AI</span></div></footer>
+
+<div class="lb" id="lb" aria-hidden="true">
+  <div class="lb-top"><span id="lbTitle"></span><span><span id="lbCount"></span> &nbsp; <button id="lbClose" aria-label="닫기">닫기 ✕</button></span></div>
+  <div class="lb-stage"><img id="lbImg" alt=""></div>
+  <div class="lb-nav"><button id="lbPrev" aria-label="이전">‹</button><button id="lbNext" aria-label="다음">›</button></div>
+  <div class="lb-desc" id="lbDesc"></div>
+</div>
+
+<script src="projects.js"></script>
+<script>
+(function(){
+  const P = (window.PROJECTS || []).slice().sort((a,b)=> (b.year||0)-(a.year||0));
+  const CATS = ["전체","건축사진","건축영상","제품 사진","행사 사진","AI 콘텐츠"];
+  const grid = document.getElementById('grid'), filters = document.getElementById('filters');
+  document.getElementById('yr').textContent = new Date().getFullYear();
+
+  // hero: first project flagged hero, else first image
+  const heroP = P.find(p=>p.hero && p.images.length) || P.find(p=>p.images.length);
+  if (heroP) document.getElementById('heroImg').src = heroP.cover || heroP.images[0];
+
+  function render(cat){
+    grid.innerHTML = '';
+    P.filter(p => cat==="전체" || p.category===cat).forEach(p=>{
+      const el = document.createElement('article');
+      el.className = 'card';
+      const cover = p.cover || p.images[0];
+      el.innerHTML = `<div class="thumb">${cover?`<img loading="lazy" src="${cover}" alt="${p.title}">`:`<div class="empty">이미지 준비 중</div>`}</div>
+        <div class="meta"><h3>${p.title}</h3><span class="sub">${p.category} · ${p.year||''}</span></div>`;
+      if (p.images.length) el.onclick = ()=>openLB(p,0);
+      grid.appendChild(el);
+    });
+  }
+  const used = new Set(P.map(p=>p.category));
+  CATS.filter(c=>c==="전체"||used.has(c)).forEach((c,i)=>{
+    const b=document.createElement('button'); b.textContent=c; if(!i) b.className='on';
+    b.onclick=()=>{[...filters.children].forEach(x=>x.className='');b.className='on';render(c)};
+    filters.appendChild(b);
+  });
+  render("전체");
+
+  // lightbox
+  const lb=document.getElementById('lb'), lbImg=document.getElementById('lbImg');
+  let cur=null, idx=0;
+  function show(){ lbImg.src=cur.images[idx]; document.getElementById('lbCount').textContent=`${idx+1} / ${cur.images.length}`; }
+  function openLB(p,i){ cur=p; idx=i; document.getElementById('lbTitle').textContent=`${p.title} — ${p.client||''}`; document.getElementById('lbDesc').textContent=p.description||''; show(); lb.classList.add('open'); document.body.style.overflow='hidden'; }
+  function close(){ lb.classList.remove('open'); document.body.style.overflow=''; }
+  document.getElementById('lbClose').onclick=close;
+  document.getElementById('lbPrev').onclick=()=>{idx=(idx-1+cur.images.length)%cur.images.length;show()};
+  document.getElementById('lbNext').onclick=()=>{idx=(idx+1)%cur.images.length;show()};
+  document.addEventListener('keydown',e=>{ if(!lb.classList.contains('open'))return;
+    if(e.key==='Escape')close(); if(e.key==='ArrowRight')document.getElementById('lbNext').click(); if(e.key==='ArrowLeft')document.getElementById('lbPrev').click(); });
+
+  // header style on scroll
+  const hdr=document.getElementById('hdr');
+  const onS=()=>hdr.classList.toggle('solid', scrollY > innerHeight*0.7);
+  addEventListener('scroll',onS,{passive:true}); onS();
+})();
+</script>
+</body>
+</html>
