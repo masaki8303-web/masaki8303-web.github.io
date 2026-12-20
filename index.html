@@ -198,8 +198,8 @@
 <script src="projects.js"></script>
 <script>
 (function(){
-  const P = (window.PROJECTS || []).slice().sort((a,b)=> (b.year||0)-(a.year||0));
-  const CATS = ["전체","건축사진","가로형 영상","숏폼","제품 사진","행사 사진","AI 콘텐츠"];
+  const P = (window.PROJECTS || []).slice();
+  const CATS = ["전체","건축사진","인테리어","푸드","제품 사진","광고","가로형 영상","숏폼","행사 사진","AI 콘텐츠"];
   const grid = document.getElementById('grid'), filters = document.getElementById('filters');
   document.getElementById('yr').textContent = new Date().getFullYear();
 
@@ -223,7 +223,7 @@
       el.className = 'card' + (p.title?'':' vonly');
       const v = vids(p), sh = isShort(p);
       const cover = p.cover || (p.images||[])[0] || (v[0] && `https://i.ytimg.com/vi/${v[0]}/${sh?'hqdefault':'maxresdefault'}.jpg`);
-      const fb = v[0] && !sh ? ` onerror="this.onerror=null;this.src='https://i.ytimg.com/vi/${v[0]}/hqdefault.jpg'"` : '';
+      const fb = v[0] && !sh && !p.cover ? ` onload="if(this.naturalWidth<=120&&!this.dataset.fb){this.dataset.fb=1;this.src='https://i.ytimg.com/vi/${v[0]}/hqdefault.jpg'}" onerror="if(!this.dataset.fb){this.dataset.fb=1;this.src='https://i.ytimg.com/vi/${v[0]}/hqdefault.jpg'}"` : '';
       const img = !cover ? `<div class="empty">이미지 준비 중</div>` : (sh && !p.cover
         ? `<img class="sbg" loading="lazy" src="${cover}" alt=""><div class="sfr"><img loading="lazy" src="${cover}" alt="${p.title}"></div>`
         : `<img loading="lazy" src="${cover}"${fb} alt="${p.title}">`);
