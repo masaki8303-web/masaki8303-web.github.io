@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>A'DAM Studio — 건축 · 제품 · 행사 사진과 영상</title>
-<meta name="description" content="A'DAM Studio는 건축사진, 건축영상, 제품 사진, 행사 사진, AI 콘텐츠를 제작합니다.">
+<title>A'DAM Studio — 건축 · 인테리어 · 제품 · 푸드 · 광고 사진과 영상</title>
+<meta name="description" content="A'DAM Studio는 건축·인테리어, 제품·푸드, 광고 촬영과 홍보영상·숏폼, AI 콘텐츠를 제작합니다.">
 <meta property="og:title" content="A'DAM Studio">
-<meta property="og:description" content="건축사진 · 건축영상 · 제품 · 행사 · AI 콘텐츠">
+<meta property="og:description" content="건축·인테리어 · 제품·푸드 · 광고 · 영상·숏폼 · AI 콘텐츠">
 <meta property="og:type" content="website">
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
 <style>
@@ -60,6 +60,17 @@
   .card .sub{font-size:13px;color:var(--mute);white-space:nowrap}
   .card .desc{font-size:14px;color:var(--mute);margin-top:4px}
 
+  /* cta */
+  .hero p{text-shadow:0 1px 10px rgba(0,0,0,.6)}
+  .hero .cta{margin-top:26px;display:flex;gap:10px;flex-wrap:wrap}
+  .btn{display:inline-block;font-size:15px;font-weight:600;padding:12px 22px;border-radius:99px;border:1px solid rgba(255,255,255,.7);color:#fff;text-decoration:none}
+  .btn.pri{background:#fff;color:#141414;border-color:#fff}
+  .services .svc-note{display:block;padding:18px 0;font-size:13px;color:#9c978e;border:0}
+  .quote{grid-column:1/-1;margin-top:8px;padding:28px 32px;border:1px solid var(--line);border-radius:14px;max-width:720px}
+  .quote b{font-size:17px}
+  .quote ul{margin:12px 0 20px 18px;color:var(--mute);font-size:15px;line-height:1.9}
+  .quote .btn{border-color:var(--ink);color:var(--ink)}
+  .quote .btn.pri{background:var(--ink);color:var(--paper)}
   /* about */
   .about{background:var(--ink);color:var(--paper)}
   .about .eyebrow{color:#9c978e}
@@ -134,8 +145,9 @@
   <div class="wrap">
     <div class="eyebrow hero-tm">Take &amp; Make Great Photography</div>
     <h1>촬영하고, 만들고,<br>완성합니다.</h1>
-    <p id="heroCopy">Take &amp; Make — 촬영부터 보정, 영상과 AI 콘텐츠까지 한 번에.</p>
-    <div class="tags"><span>건축사진</span><span>건축영상</span><span>제품 사진</span><span>행사 사진</span><span>AI 콘텐츠</span></div>
+    <p id="heroCopy"><b>건축·인테리어, 제품·푸드, 광고 촬영</b><br>사진부터 숏폼·홍보영상까지 한 번에 제작합니다.</p>
+    <div class="cta"><a class="btn pri" href="#contact">촬영 문의</a><a class="btn" href="#work">포트폴리오 보기</a></div>
+    <div class="tags"><span>건축사진</span><span>인테리어</span><span>제품 사진</span><span>푸드</span><span>광고</span><span>영상 · 숏폼</span><span>AI 콘텐츠</span></div>
   </div>
 </section>
 
@@ -143,7 +155,7 @@
   <div class="wrap">
     <div class="work-head">
       <div>
-        <div class="eyebrow">Selected Work</div>
+        <div class="eyebrow">Work</div>
         <h2>포트폴리오</h2>
       </div>
       <div class="filters" id="filters"></div>
@@ -165,11 +177,12 @@
       </div>
     </div>
     <ul class="services">
-      <li><i>01</i><div><b>건축사진</b><small>아파트 단지 · 상업시설 · 인테리어 · 드론 항공</small></div></li>
-      <li><i>02</i><div><b>건축영상</b><small>단지 홍보영상 · 준공 기록 · 시네마틱 드론</small></div></li>
-      <li><i>03</i><div><b>제품 사진</b><small>상세페이지 · 누끼 · 연출 컷</small></div></li>
-      <li><i>04</i><div><b>행사 사진</b><small>기업 행사 · 세미나 · 오픈 행사 현장 스케치</small></div></li>
+      <li><i>01</i><div><b>건축 · 인테리어 사진</b><small>아파트 단지 · 상업시설 · 인테리어 · 드론 항공</small></div></li>
+      <li><i>02</i><div><b>영상 · 숏폼</b><small>단지 홍보영상 · 준공 기록 · 시네마틱 드론 · 숏폼</small></div></li>
+      <li><i>03</i><div><b>제품 · 푸드 사진</b><small>상세페이지 · 누끼 · 연출 컷 · 메뉴 촬영</small></div></li>
+      <li><i>04</i><div><b>광고 촬영</b><small>광고 모델 · 캠페인 비주얼</small></div></li>
       <li><i>05</i><div><b>AI 콘텐츠</b><small>AI 이미지 · 영상 기반 홍보 콘텐츠 제작</small></div></li>
+      <li class="svc-note">기업 행사 · 오픈 현장 스케치 촬영도 문의 주시면 진행 가능합니다.</li>
     </ul>
   </div>
 </section>
@@ -185,10 +198,15 @@
       <dt>Phone</dt><dd><a href="tel:01099931600">010-9993-1600</a></dd>
       <dt>Instagram</dt><dd><a href="https://www.instagram.com/adam_studio.official/" target="_blank" rel="noopener">@adam_studio.official</a></dd>
     </dl>
+    <div class="quote">
+      <b>견적 문의 시 함께 알려주세요</b>
+      <ul><li>촬영 종류 (건축·인테리어 / 제품·푸드 / 광고 / 영상·숏폼 등)</li><li>촬영 장소(지역)와 희망 일정</li><li>예상 촬영 시간 또는 컷 수</li><li>납품 형태 (사진 · 가로형 영상 · 숏폼)</li><li>사용 범위 (홈페이지 · SNS · 광고 · 인쇄물 등)</li></ul>
+      <a class="btn pri" id="quoteMail" href="#">이메일로 견적 문의하기</a>
+    </div>
   </div>
 </section>
 
-<footer><div class="wrap"><span>© <span id="yr"></span> A'DAM Studio</span><span>Architecture · Product · Event · AI</span></div><div class="wrap" style="margin-top:8px;font-size:12px;opacity:.8"><span>tmgp = Take &amp; Make Great Photography — inspired by Gavin Hoey (Adorama)</span></div></footer>
+<footer><div class="wrap"><span>© <span id="yr"></span> A'DAM Studio</span><span>Architecture · Interior · Product · Food · Film · AI</span></div><div class="wrap" style="margin-top:8px;font-size:12px;opacity:.8"><span>tmgp = Take &amp; Make Great Photography — inspired by Gavin Hoey (Adorama)</span></div></footer>
 
 <div class="lb" id="lb" aria-hidden="true">
   <div class="lb-top"><span id="lbTitle"></span><span><span id="lbCount"></span> &nbsp; <button id="lbClose" aria-label="닫기">닫기 ✕</button></span></div>
@@ -274,6 +292,8 @@
   const onS=()=>hdr.classList.toggle('solid', scrollY > innerHeight*0.7);
   addEventListener('scroll',onS,{passive:true}); onS();
 })();
+  (function(){const sub='[촬영 문의] ';const body='안녕하세요, A\'DAM Studio에 촬영 문의드립니다.\n\n1. 촬영 종류: \n2. 촬영 장소(지역): \n3. 희망 일정: \n4. 예상 촬영 시간 / 컷 수: \n5. 납품 형태(사진·가로형 영상·숏폼): \n6. 사용 범위(홈페이지·SNS·광고·인쇄 등): \n7. 담당자 연락처: \n';
+    const a=document.getElementById('quoteMail'); if(a) a.href='mailto:cb_photo@tmgp.co.kr?subject='+encodeURIComponent(sub)+'&body='+encodeURIComponent(body);})();
 </script>
 </body>
 </html>
